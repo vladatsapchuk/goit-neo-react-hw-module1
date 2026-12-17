@@ -1,0 +1,14 @@
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  min-width: 110px;
+}
